@@ -1,0 +1,9 @@
+# Study data is deliberately left out
+/data_*/
+/materials/
+/materials.zip
+.Rhistory
+.Rproj.user
+*.RData
+__pycache__/
+node_modules/

@@ -1,0 +1,272 @@
+
+-- 1 files
+PASS  1 files: every original file is present and only the intended ones differ  [1814 files; changed: README.md, index.html, js/initialise_dev_settings.js]
+PASS  1 files: all 19 task module files are byte-identical
+PASS  1 files: every picture named in the task code exists  [23 pictures; missing: ]
+PASS  1 files: the project copy of Chart.js is the published 4.6.3 file, and the page uses it
+PASS  1 files: every matrix picture has its answers picture  [839 matrices]
+
+-- 2 equivalence
+PASS  2 equivalence: Form 2 (223301), with intro: both sessions reached the last screen  [1257 trials]
+PASS  2 equivalence: Form 2 (223301), with intro: recorded data identical  [1257 trials, 22640 fields; {}]
+PASS  2 equivalence: Form 2 (223301), with intro: stimulus and response-scale sizes identical  [1337 measurements]
+PASS  2 equivalence: Form 2 (223301), with intro: same CSV columns, same random draws, same interaction events  [118 columns, 11716 draws]
+PASS  2 equivalence: Form 2 (223301), with intro: no page errors or missing files
+PASS  2 equivalence: Form 2 (223301), with intro: the redesign contacts no outside site  [86 requests]
+PASS  2 equivalence: Form 1 (33ff78), with intro: both sessions reached the last screen  [1309 trials]
+PASS  2 equivalence: Form 1 (33ff78), with intro: recorded data identical  [1309 trials, 23726 fields; {}]
+PASS  2 equivalence: Form 1 (33ff78), with intro: stimulus and response-scale sizes identical  [1404 measurements]
+PASS  2 equivalence: Form 1 (33ff78), with intro: same CSV columns, same random draws, same interaction events  [112 columns, 12251 draws]
+PASS  2 equivalence: Form 1 (33ff78), with intro: no page errors or missing files
+PASS  2 equivalence: Form 1 (33ff78), with intro: the redesign contacts no outside site  [175 requests]
+PASS  2 equivalence: Conditional forecasting (developer menu off in both): both sessions reached the last screen  [22 trials]
+PASS  2 equivalence: Conditional forecasting (developer menu off in both): recorded data identical  [22 trials, 245 fields; {}]
+PASS  2 equivalence: Conditional forecasting (developer menu off in both): stimulus and response-scale sizes identical  [4 measurements]
+PASS  2 equivalence: Conditional forecasting (developer menu off in both): same CSV columns, same random draws, same interaction events  [24 columns, 1513 draws]
+PASS  2 equivalence: Conditional forecasting (developer menu off in both): no page errors or missing files
+PASS  2 equivalence: Conditional forecasting (developer menu off in both): the redesign contacts no outside site  [53 requests]
+PASS  2 equivalence: KNOWN ORIGINAL BUG still there in the original: conditional forecasting crashes with the developer menu on
+PASS  2 equivalence: KNOWN ORIGINAL BUG still there in the redesign with ?dev=1: conditional forecasting crashes with the developer menu on
+PASS  2 equivalence: No one answers anything (every timer runs out): both sessions reached the last screen  [85 trials]
+PASS  2 equivalence: No one answers anything (every timer runs out): recorded data identical  [85 trials, 1116 fields; {}]
+PASS  2 equivalence: No one answers anything (every timer runs out): stimulus and response-scale sizes identical  [80 measurements]
+PASS  2 equivalence: No one answers anything (every timer runs out): same CSV columns, same random draws, same interaction events  [50 columns, 1633 draws]
+PASS  2 equivalence: No one answers anything (every timer runs out): no page errors or missing files
+PASS  2 equivalence: No one answers anything (every timer runs out): the redesign contacts no outside site  [69 requests]
+
+-- 3 window sizes
+PASS  3 window sizes: 840 x 500: both sessions reached the last screen  [356 trials]
+PASS  3 window sizes: 840 x 500: recorded data identical  [356 trials, 6360 fields; {}]
+PASS  3 window sizes: 840 x 500: stimulus and response-scale sizes identical  [596 measurements]
+PASS  3 window sizes: 840 x 500: same CSV columns, same random draws, same interaction events  [70 columns, 7372 draws]
+PASS  3 window sizes: 840 x 500: no page errors or missing files
+PASS  3 window sizes: 840 x 500: the redesign contacts no outside site  [163 requests]
+PASS  3 window sizes: 1024 x 768: both sessions reached the last screen  [356 trials]
+PASS  3 window sizes: 1024 x 768: recorded data identical  [356 trials, 6360 fields; {}]
+PASS  3 window sizes: 1024 x 768: stimulus and response-scale sizes identical  [584 measurements]
+PASS  3 window sizes: 1024 x 768: same CSV columns, same random draws, same interaction events  [70 columns, 7372 draws]
+PASS  3 window sizes: 1024 x 768: no page errors or missing files
+PASS  3 window sizes: 1024 x 768: the redesign contacts no outside site  [163 requests]
+PASS  3 window sizes: 1440 x 900: both sessions reached the last screen  [356 trials]
+PASS  3 window sizes: 1440 x 900: recorded data identical  [356 trials, 6360 fields; {}]
+PASS  3 window sizes: 1440 x 900: stimulus and response-scale sizes identical  [583 measurements]
+PASS  3 window sizes: 1440 x 900: same CSV columns, same random draws, same interaction events  [70 columns, 7372 draws]
+PASS  3 window sizes: 1440 x 900: no page errors or missing files
+PASS  3 window sizes: 1440 x 900: the redesign contacts no outside site  [163 requests]
+PASS  3 window sizes: 1920 x 1080: both sessions reached the last screen  [356 trials]
+PASS  3 window sizes: 1920 x 1080: recorded data identical  [356 trials, 6360 fields; {}]
+PASS  3 window sizes: 1920 x 1080: stimulus and response-scale sizes identical  [589 measurements]
+PASS  3 window sizes: 1920 x 1080: same CSV columns, same random draws, same interaction events  [70 columns, 7372 draws]
+PASS  3 window sizes: 1920 x 1080: no page errors or missing files
+PASS  3 window sizes: 1920 x 1080: the redesign contacts no outside site  [163 requests]
+
+-- 4 order
+PASS  4 order: task order matches the original for 12 random starts
+PASS  4 order: order is shuffled, and paired tasks stay together  [12 different orders]
+
+-- 5 timer and progress
+PASS  5 timer and progress: real-time countdown: one second per second  [30s to 25s in 5.0s]
+PASS  5 timer and progress: timer is in the upper right corner
+PASS  5 timer and progress: page closes by itself at zero and the data say so
+PASS  5 timer and progress: progress only moves forward, ends at 100%, and bar, text and screen-reader value agree  [0, 20, 53, 80, 100]
+PASS  5 timer and progress: progress bar is on the left
+
+-- 6 resume
+PASS  6 resume: returning participant: both sessions reached the last screen  [29 trials]
+PASS  6 resume: returning participant: recorded data identical  [29 trials, 328 fields; {}]
+PASS  6 resume: returning participant: stimulus and response-scale sizes identical  [1 measurements]
+PASS  6 resume: returning participant: same CSV columns, same random draws, same interaction events  [42 columns, 1512 draws]
+PASS  6 resume: returning participant: no page errors or missing files
+PASS  6 resume: returning participant: the redesign contacts no outside site  [53 requests]
+PASS  6 resume: finished tasks and the welcome page are skipped; the others run
+PASS  6 resume: checkpoint numbering continues from the saved position  [4 ADMC Framing A1__completed | 5 Cognitive Reflection__completed | 6 experiment__completed]
+PASS  6 resume: each checkpoint and restart record reaches the save functions
+
+-- 7 export
+PASS  7 export: ending the experiment downloads <subject>_data.csv  [R_6968542_data.csv; original: R_6968542_data.csv]
+INFO  raw data shown on screen after a programmatic end: original false redesign false
+
+-- 8 researcher menu
+PASS  8 researcher menu: not shown to participants
+PASS  8 researcher menu: shown with ?dev=1
+PASS  8 researcher menu: opens from the keyboard
+PASS  8 researcher menu: lists all 14 tasks of form 2
+PASS  8 researcher menu: "Set options" writes the choices to the address and keeps the menu  [?experiment=sit,true,frm,223301&leapfrog=toi,1,sv,true&shipley_vocab=toi,2&time_series=toi,3,uav,true&admc_rc1=toi,4&coh]
+PASS  8 researcher menu: chosen settings take effect
+PASS  8 researcher menu: "Reset to default" clears them
+PASS  8 researcher menu: no errors
+PASS  8 researcher menu: single task by address: conditional_forecasting
+PASS  8 researcher menu: single task by address: shipley_vocab
+PASS  8 researcher menu: single task by address: raven_matrix
+
+-- 9 simulation
+PASS  9 simulation: built-in simulation reaches the last screen, as in the original  [original 485 trials, redesign 485 trials]
+PASS  9 simulation: same trials in both versions
+PASS  9 simulation: no errors
+
+-- 10 screens and access
+PASS  10 screens and access: every control and picture has a name for screen readers  [344 screens; ]
+PASS  10 screens and access: no sideways scrolling
+PASS  10 screens and access: timer and progress bar never cover the content
+
+-- 11 intro and small screens
+PASS  11 intro and small screens: zoom is not blocked
+PASS  11 intro and small screens: Start is reachable with Tab and shows a focus ring
+PASS  11 intro and small screens: Enter starts the study
+PASS  11 intro and small screens: full-screen step works with a real mouse click
+PASS  11 intro and small screens: phone (390 x 844): pages fit, and the original size rule is explained
+PASS  11 intro and small screens: tablet, upright (768 x 1024): pages fit, and the original size rule is explained
+PASS  11 intro and small screens: tablet, upright: continues once the window is large enough
+FAIL  11 intro and small screens: small laptop window (800 x 600): pages fit, and the original size rule is explained
+PASS  11 intro and small screens: small laptop window: continues once the window is large enough
+PASS  11 intro and small screens: a new instruction page starts at its top  [scroll 0]
+INFO  original: scroll position after moving to page 2 = 0
+
+-- 12 contrast
+PASS  12 contrast: text on page  [11.72:1, needs 4.5]
+PASS  12 contrast: quiet text on page  [5.93:1, needs 4.5]
+PASS  12 contrast: button text  [13.05:1, needs 4.5]
+PASS  12 contrast: disabled button text  [4.97:1, needs 4.5]
+PASS  12 contrast: note text on blue  [9.00:1, needs 4.5]
+PASS  12 contrast: placeholder  [4.84:1, needs 4.5]
+PASS  12 contrast: progress fill on track  [3.32:1, needs 3]
+PASS  12 contrast: focus ring on page  [4.60:1, needs 3]
+PASS  12 contrast: field and scale edge  [3.50:1, needs 3]
+PASS  12 contrast: "silver coin" message  [13.05:1, needs 4.5]
+PASS  12 contrast: "gold coin" message  [9.31:1, needs 4.5]
+
+109 of 110 checks passed
+FAILED 11 intro and small screens | small laptop window (800 x 600): pages fit, and the original size rule is explained | false | 
+
+===== Group 11 again, after the test was changed to wait for the message instead of a fixed 1.5 seconds =====
+
+-- 11 intro and small screens
+PASS  11 intro and small screens: zoom is not blocked
+PASS  11 intro and small screens: Start is reachable with Tab and shows a focus ring
+PASS  11 intro and small screens: Enter starts the study
+PASS  11 intro and small screens: full-screen step works with a real mouse click
+PASS  11 intro and small screens: phone (390 x 844): pages fit, and the original size rule is explained
+PASS  11 intro and small screens: tablet, upright (768 x 1024): pages fit, and the original size rule is explained
+PASS  11 intro and small screens: tablet, upright: continues once the window is large enough
+PASS  11 intro and small screens: small laptop window (800 x 600): pages fit, and the original size rule is explained
+PASS  11 intro and small screens: small laptop window: continues once the window is large enough
+PASS  11 intro and small screens: a new instruction page starts at its top  [scroll 0]
+INFO  original: scroll position after moving to page 2 = 0
+
+10 of 10 checks passed
+
+===== node tests/practice.mjs =====
+PASS  cognitive_reflection: reaches the results page
+PASS  cognitive_reflection: shows a result and all 7 answers  [5 of 7 correct; 7 rows]
+PASS  cognitive_reflection: no errors, blanks or missing files
+PASS  cognitive_reflection: the practice links cover nothing
+PASS  cognitive_reflection: only this task ran, and the download has data  [1]
+PASS  number_series: reaches the results page
+PASS  number_series: shows a result and all 9 answers  [1 of 9 correct; 9 rows]
+PASS  number_series: no errors, blanks or missing files
+PASS  number_series: the practice links cover nothing
+PASS  number_series: only this task ran, and the download has data  [1]
+PASS  raven_matrix: reaches the results page
+PASS  raven_matrix: shows a result and all 42 answers  [6 of 42 correct; 42 rows]
+PASS  raven_matrix: no errors, blanks or missing files
+PASS  raven_matrix: the practice links cover nothing
+PASS  raven_matrix: only this task ran, and the download has data  [1]
+PASS  graph_literacy: reaches the results page
+PASS  graph_literacy: shows a result and all 13 answers  [1 of 13 correct; 13 rows]
+PASS  graph_literacy: no errors, blanks or missing files
+PASS  graph_literacy: the practice links cover nothing
+PASS  graph_literacy: only this task ran, and the download has data  [1]
+PASS  time_series: reaches the results page
+PASS  time_series: shows a result and all 16 answers  [0.0973 average squared error (0 is perfect); 16 rows]
+PASS  time_series: no errors, blanks or missing files
+PASS  time_series: the practice links cover nothing
+PASS  time_series: only this task ran, and the download has data  [1]
+PASS  coherence_forecasting: reaches the results page
+PASS  coherence_forecasting: shows a result and all 11 answers  [0.58 consistency, from 0 to 1; 11 rows]
+PASS  coherence_forecasting: no errors, blanks or missing files
+PASS  coherence_forecasting: the practice links cover nothing
+PASS  coherence_forecasting: only this task ran, and the download has data  [1]
+PASS  bayesian_update_easy: reaches the results page
+PASS  bayesian_update_easy: shows a result and all 40 answers  [1.83 average distance from the ideal answer (0 is perfect); 40 rows]
+PASS  bayesian_update_easy: no errors, blanks or missing files
+PASS  bayesian_update_easy: the practice links cover nothing
+PASS  bayesian_update_easy: only this task ran, and the download has data  [1]
+PASS  bayesian_update_hard: reaches the results page
+PASS  bayesian_update_hard: shows a result and all 40 answers  [1.39 average distance from the ideal answer (0 is perfect); 40 rows]
+PASS  bayesian_update_hard: no errors, blanks or missing files
+PASS  bayesian_update_hard: the practice links cover nothing
+PASS  bayesian_update_hard: only this task ran, and the download has data  [1]
+PASS  impossible_question: reaches the results page
+PASS  impossible_question: shows a result and all 30 answers  [8 of 24 general knowledge questions correct; 30 rows]
+PASS  impossible_question: no errors, blanks or missing files
+PASS  impossible_question: the practice links cover nothing
+PASS  impossible_question: only this task ran, and the download has data  [1]
+PASS  conditional_forecasting: reaches the results page
+PASS  conditional_forecasting: shows a result and all 24 answers  [24 of 24 questions answered; 24 rows]
+PASS  conditional_forecasting: no errors, blanks or missing files
+PASS  conditional_forecasting: the practice links cover nothing
+PASS  conditional_forecasting: only this task ran, and the download has data  [1]
+PASS  denominator_neglect_version_A: reaches the results page
+PASS  denominator_neglect_version_A: shows a result and all 48 answers  [24 of 46 better lotteries chosen; 48 rows]
+PASS  denominator_neglect_version_A: no errors, blanks or missing files
+PASS  denominator_neglect_version_A: the practice links cover nothing
+PASS  denominator_neglect_version_A: only this task ran, and the download has data  [1]
+PASS  denominator_neglect_version_B: reaches the results page
+PASS  denominator_neglect_version_B: shows a result and all 48 answers  [21 of 46 better lotteries chosen; 48 rows]
+PASS  denominator_neglect_version_B: no errors, blanks or missing files
+PASS  denominator_neglect_version_B: the practice links cover nothing
+PASS  denominator_neglect_version_B: only this task ran, and the download has data  [1]
+PASS  framing_ratings: reaches the results page
+PASS  framing_ratings: shows a result and all 7 answers  [1.86 average change between the two wordings (0 to 5); 7 rows]
+PASS  framing_ratings: no errors, blanks or missing files
+PASS  framing_ratings: the practice links cover nothing
+PASS  framing_ratings: only this task ran, and the download has data  [2]
+PASS  framing_choices: reaches the results page
+PASS  framing_choices: shows a result and all 7 answers  [1.86 average change between the two wordings (0 to 5); 7 rows]
+PASS  framing_choices: no errors, blanks or missing files
+PASS  framing_choices: the practice links cover nothing
+PASS  framing_choices: only this task ran, and the download has data  [2]
+PASS  admc_rp: reaches the results page
+PASS  admc_rp: shows a result and all 20 answers  [8 of 16 order checks passed; 20 rows]
+PASS  admc_rp: no errors, blanks or missing files
+PASS  admc_rp: the practice links cover nothing
+PASS  admc_rp: only this task ran, and the download has data  [1]
+PASS  admc_dr: reaches the results page
+PASS  admc_dr: shows a result and all 10 answers  [6 of 15 points; 10 rows]
+PASS  admc_dr: no errors, blanks or missing files
+PASS  admc_dr: the practice links cover nothing
+PASS  admc_dr: only this task ran, and the download has data  [1]
+PASS  leapfrog: reaches the results page
+PASS  leapfrog: shows a result and all 200 answers  [43% of your choices were the better option; 200 rows]
+PASS  leapfrog: no errors, blanks or missing files
+PASS  leapfrog: the practice links cover nothing
+PASS  leapfrog: only this task ran, and the download has data  [1]
+PASS  results page without answers says so
+PASS  chooser lists 17 tasks and 2 unavailable ones
+PASS  "Finish now" before any saved answer explains itself
+PASS  small window: start is held back with a reason, and nothing scrolls sideways
+PASS  the participant version has no practice links and loads no practice code
+
+90 of 90 checks passed
+
+===== node tests/scoring.mjs =====
+gl_correct_mean: 1186 of 1186 identical
+impossible_question_GK_mean_correct: 2364 of 2364 identical
+impossible_question_IQ_mean_correct: 2364 of 2364 identical
+impossible_question_GK_calibration: 2364 of 2364 identical
+time_series_mse_mean: 2361 of 2361 identical
+bayesian_update_easy_mean: 2362 of 2362 identical
+bayesian_update_hard_mean: 2364 of 2364 identical
+dn_version_A_correct_mean: 2336 of 2336 identical
+dn_version_B_correct_mean: 2337 of 2337 identical
+leapfrog_optimal_choice_mean: 2336 of 2336 identical
+cfs_score_mean: 1188 of 1188 identical
+crt_correct_mean: 1189 of 1189 identical
+number_series_correct_mean: 1188 of 1189 identical
+raven_correct_mean: 1183 of 1183 identical
+resistance_to_framing_score_mean: 1178 of 1179 identical
+risk_perception_prop_consistent: 1185 of 1186 identical
+dr_score_mean: 1190 of 1190 identical
+
+30675 of 30678 published scores reproduced
+

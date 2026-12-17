@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Choose a task - Forecasting Proficiency Test</title>
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2329332F'/%3E%3Cpath d='M7 21l6-6 4 4 8-9' fill='none' stroke='%23BFD5CE' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+	<link rel="stylesheet" href="css/practice.css">
+</head>
+<body>
+<main>
+	<h1>Choose a task</h1>
+	<p class="lead">Try one task and see your results at the end. Your answers stay in this browser tab and are never sent.</p>
+	<p id="too-small" class="notice" role="status" hidden>The tasks need a larger window: at least 840 by 500 pixels. Enlarge this window to start.</p>
+	<div id="groups"></div>
+	<section>
+		<h2>Not available</h2>
+		<ul id="unavailable" class="plain"></ul>
+	</section>
+	<section class="full">
+		<h2>The full study</h2>
+		<p>All tasks of one form in a row, as a participant sees them. It takes a little over an hour and shows no results.</p>
+		<a class="button quiet" href="index.html">Open the full study</a>
+	</section>
+</main>
+<script type="module">
+	import { GROUPS, UNAVAILABLE, task_url } from "./js/ui/task-list.js";
+	const el = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children); return e; };
+	const too_small = () => innerWidth < 840 || innerHeight < 500;
+	const notice = document.querySelector("#too-small");
+	for (const group of GROUPS) {
+		const list = el("ul", { className: "tasks" }, ...group.tasks.map(task => {
+			const link = el("a", { href: task_url(task), id: `start-${task.id}`, className: "button" }, "Start", el("span", { className: "hidden-text" }, ` ${task.name}`));
+			link.addEventListener("click", event => { if (too_small()) { event.preventDefault(); notice.scrollIntoView({ block: "center" }); } });
+			return el("li", {}, el("div", {}, el("h3", {}, task.name), el("p", {}, task.about)), el("span", { className: "time" }, `about ${task.minutes} min`), link);
+		}));
+		document.querySelector("#groups").append(el("section", {}, el("h2", {}, group.title), list));
+	}
+	document.querySelector("#unavailable").append(...UNAVAILABLE.map(t => el("li", {}, el("strong", {}, t.name), ` ${t.about}`)));
+	const check = () => { notice.hidden = !too_small(); };
+	addEventListener("resize", check); check();
+</script>
+</body>
+</html>
