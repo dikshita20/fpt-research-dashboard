@@ -13,6 +13,12 @@ A local dashboard for the Forecasting Proficiency Test (FPT), Study 2, and a red
 
 Download this repository, open `dashboard/experiment-demo` and double-click `Start-Experiment.bat`. You need Windows with Python 3 or Node.js. On a Mac or Linux, run `python3 serve.py` in that folder.
 
+## Put the experiment online
+
+`vercel.json` tells Vercel to publish `dashboard/experiment-demo` and open the task list first. Import this repository in Vercel and keep the default settings. Online, it is still a demonstration and saves no answers.
+
+The dashboard cannot run on Vercel, because it needs R and the study's data files.
+
 ## Run the dashboard
 
 The study's data files are **not** included here. The dashboard reads them from the folder above `dashboard/`, so put these folders from the original study repository next to it:
